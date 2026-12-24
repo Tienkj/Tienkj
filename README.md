@@ -15,6 +15,7 @@ Học sinh · Đam mê Web & AI · Phát triển Minecraft Addon
 
 ![GitHub stats](https://github-readme-stats.vercel.app/api?username=Tienkj&show_icons=true&theme=tokyonight&hide_border=true)
 ![Ngôn ngữ dùng nhiều](https://github-readme-stats.vercel.app/api/top-langs/?username=Tienkj&layout=compact&theme=tokyonight&hide_border=true)
+![GitHub Streak](https://streak-stats.demolab.com/?user=Tienkj&theme=tokyonight&hide_border=true)
 
 ## Liên hệ
 
